@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "biznia-business": {
+      "type": "http",
+      "url": "${user_config.business_link}"
+    }
+  }
+}

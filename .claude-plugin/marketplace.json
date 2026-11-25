@@ -1,0 +1,24 @@
+{
+  "name": "biznia",
+  "description": "Official Biznia plugins for Claude — book local services in Sarnia, Ontario, and run your Biznia business.",
+  "owner": {
+    "name": "Biznia",
+    "url": "https://biznia.ca"
+  },
+  "plugins": [
+    {
+      "name": "biznia",
+      "source": "./plugins/biznia",
+      "description": "Find, price and book local services, order from local shops, and rent rooms by the night in Sarnia, Ontario.",
+      "category": "productivity",
+      "tags": ["local-services", "booking", "sarnia"]
+    },
+    {
+      "name": "biznia-business",
+      "source": "./plugins/biznia-business",
+      "description": "For Biznia business owners: manage your listing, schedule, staff, bookings, orders, quotes, refunds and Stripe payouts from Claude.",
+      "category": "productivity",
+      "tags": ["small-business", "booking-management", "sarnia"]
+    }
+  ]
+}
