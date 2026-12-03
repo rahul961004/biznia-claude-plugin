@@ -9,7 +9,7 @@
     {
       "name": "biznia",
       "source": "./plugins/biznia",
-      "description": "Find, price and book local services, order from local shops, and rent rooms by the night in Sarnia, Ontario.",
+      "description": "Find, price and book local services in Sarnia, Ontario — currently home cleaning in a free pilot, with more services to come.",
       "category": "productivity",
       "tags": ["local-services", "booking", "sarnia"]
     },

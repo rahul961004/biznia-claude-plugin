@@ -1,17 +1,17 @@
 # Biznia plugins for Claude
 
-These are the official [Biznia](https://biznia.ca) plugins for Claude. Biznia is a booking platform for real local businesses in Sarnia, Ontario. It covers home and personal services, local shops, classes, and rooms rented by the night, all with real prices and live availability.
+These are the official [Biznia](https://biznia.ca) plugins for Claude. Biznia is a booking platform for real local businesses in Sarnia, Ontario, with real prices and live availability.
+
+**Free pilot:** Biznia is currently in a free pilot in Sarnia with a limited catalog — home cleaning services today, expanding to more trades and shops as businesses join.
 
 | Plugin | For | What it does |
 |---|---|---|
-| [`biznia`](plugins/biznia) | Customers | Find, price and book local services, order from local shops, rent rooms by the night, and track your bookings, orders, quotes and refund requests. |
+| [`biznia`](plugins/biznia) | Customers | Find, price and book local services (home cleaning in the pilot today), and track your bookings, orders, quotes and refund requests. |
 | [`biznia-business`](plugins/biznia-business) | Business owners on Biznia | Manage your listing, prices, schedule, staff, rentals, bookings, orders, quotes, reviews, refunds and Stripe payouts. |
 
 Both plugins connect Claude to Biznia's remote MCP server at `https://biznia-mcp.vercel.app`. They run nothing on your computer: no scripts, hooks or local servers.
 
 ## Install
-
-**From the Claude plugin directory:** search for **Biznia**.
 
 **In Claude Code, from this repository:**
 

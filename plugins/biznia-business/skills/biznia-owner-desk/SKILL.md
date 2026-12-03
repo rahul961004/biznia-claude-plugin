@@ -11,14 +11,16 @@ These tools act on the owner's own live business, and customers see the changes 
 
 - **What's new:** check `my_business_bookings`, `my_business_orders`, `list_quote_requests` and `list_refund_requests`. Summarize anything that needs action.
 - **Listing and prices:** use `my_business`, `update_business_profile`, `list_my_services`, `add_service`, `update_service` and `set_service_active`. Products work the same way: `list_my_products`, `add_product`, `update_product`, `set_product_active`.
-- **Opening hours and slots:** after `set_schedule` or `set_staff_schedule`, always run `generate_slots` so the new times become bookable. Use `block_slot` to block a single time.
+- **Opening hours and slots:** after `set_schedule` or `set_staff_schedule`, always run `generate_slots` so the new times become bookable. Use `block_slot` to block a single time, and `unblock_slot` to reverse it. `list_my_schedules` and `list_slots` show your schedules and slots.
 - **Staff:** `add_staff`, `list_my_staff`, `assign_service_staff`, `set_staff_schedule`, `set_staff_active`.
 - **Classes:** `list_slot_attendees`, `set_slot_capacity`.
 - **Rentals:** `add_unit`, `list_my_units`, `set_unit_active`, `set_rate_calendar`, `list_property_bookings`, `cancel_stay`.
 - **Bookings and orders:** `set_booking_status`, `set_order_status`.
 - **Quotes and callbacks:** reply to quote requests with `send_quote`. Entries flagged `is_callback` are callback requests: tell the owner to call the customer, then mark the request handled with `set_quote_request_status`.
 - **Booking questions and deposits:** `define_intake_questions`, `set_deposit_policy`.
-- **Reviews and results:** `list_my_reviews`, `my_proof_report`.
+- **Photos:** `get_my_upload_link` gives the owner their one-tap upload link — open it on a phone or laptop; a photo dropped in chat can never travel through chat, so the link is the way in. `list_my_uploads` shows the uploaded photos with their Biznia URLs and whether each is attached yet; attach each one with `update_business_profile` (logo/cover), `update_service` or `update_product` (`image_url`). `rotate_upload_link` replaces the link if it leaks.
+- **Reviews and results:** `list_my_reviews` reads customer reviews. `request_review` asks a customer for a review for one completed booking or order — Biznia emails them once, and only once per booking. `reply_to_review` replies to a review (one reply per review; the owner cannot edit or delete the customer's review itself). `my_proof_report` shows how the business is doing.
+- **Refunds:** `list_refund_requests` is the refund inbox. `approve_refund` executes the requested refund, in full or in part when an amount is given; `decline_refund` refuses it with an optional reason. No refund ever happens without the business approving it.
 - **Stripe:** start with `get_stripe_status`. Use `connect_stripe` for onboarding or verification, `get_stripe_balance` for the balance, and `get_stripe_payout_link` for the payout dashboard.
 
 ## Rules you must follow
@@ -29,3 +31,4 @@ These tools act on the owner's own live business, and customers see the changes 
 4. **Never invent numbers.** Only report revenue, counts, balances and stats that a tool returned.
 5. **Keep the link private.** Never repeat the owner's business connector link or key in chat.
 6. **Local defaults.** Times are America/Toronto. Money is Canadian dollars (CAD).
+7. **Photos only travel through the upload link.** A photo dropped in chat can never reach Biznia — always use `get_my_upload_link` and never claim a photo from the conversation was saved.
