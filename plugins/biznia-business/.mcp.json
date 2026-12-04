@@ -2,7 +2,7 @@
   "mcpServers": {
     "biznia-business": {
       "type": "http",
-      "url": "${user_config.business_link}"
+      "url": "https://biznia-mcp.vercel.app/api/mcp/business"
     }
   }
 }
