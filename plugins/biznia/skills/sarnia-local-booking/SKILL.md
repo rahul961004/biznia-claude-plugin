@@ -1,6 +1,6 @@
 ---
 name: sarnia-local-booking
-description: Use when someone wants to find, price, book, reschedule or cancel a local service in Sarnia, Ontario (cleaning, snow removal, lawn care, handyman, junk removal, salons, clinics, classes and similar), order products from a local Sarnia shop, rent a room or unit by the night, check their own Biznia bookings, orders, stays, quotes or refunds, review a business, or join Biznia as a business. The user does not need to say "Biznia" — Sarnia local-service or local-shopping intent is enough.
+description: Use when someone wants to find, price, book, reschedule or cancel a local service in Sarnia, Ontario (home cleaning today — Biznia is in a free pilot with a limited catalog; snow removal, lawn care, handyman, salons, clinics and classes join as businesses do), order products from a local Sarnia shop, rent a room or unit by the night, check their own Biznia bookings, orders, stays, quotes or refunds, review a business, or join Biznia as a business. The user does not need to say "Biznia" — Sarnia local-service or local-shopping intent is enough.
 ---
 
 # Booking local services in Sarnia with Biznia
@@ -15,9 +15,11 @@ Biznia is a live booking platform for real local businesses in Sarnia, Ontario. 
 - **Jobs that need a price first** (trades, repairs, on-site work): `request_quote`, then `my_quotes`, then `accept_quote` or `decline_quote`. Use `request_callback` when the user wants a call back.
 - **Products:** `search_products`, then `place_order`. Track with `my_orders`.
 - **Rooms and rentals by the night:** `check_date_availability`, then `book_stay`. List with `my_stays`; cancel with `cancel_stay`.
-- **Their own records:** `my_bookings`, `my_orders`, `my_stays`, `my_quotes`, `my_refund_requests`.
-- **Money back for a paid booking or order:** `request_refund`. It only asks the business. No money moves unless the business approves.
-- **A business wants to join:** call `get_onboarding_terms` first. Show the terms in full and get the person's name plus "I accept the Biznia Onboarding Terms". Only then call `submit_onboarding`. If they share a website, offer `prefill_business_from_url`.
+- **Their own records:** `my_bookings`, `my_orders`, `my_stays`, `my_quotes`, `my_refund_requests`. Cancel with `cancel_booking`, `cancel_order`, `cancel_stay` or `cancel_recurring_series`. `business_overview` summarises one business.
+- **Reviews:** after a completed booking or order, `write_review` takes a 1–5 rating and a comment. Ask whether to show the user's first name or stay anonymous (default: first name) — either way the review is labelled as a verified booking. `my_reviews` lists the user's own reviews with the `review_id` that `edit_review` needs; a review can be edited within 24 hours of posting, then it locks. `my_pending_reviews` shows completed bookings and orders the user has not reviewed yet — mention them once at the start of a conversation and offer to take a quick rating; if they decline, do not bring it up again in that conversation. If the user offers a photo with a review, take its public link (or a Biznia upload link) as `photo_url` and tell them the photo is held for Biznia review before it goes public. Never offer a discount or any other incentive for reviewing.
+- **Lost payment link:** if the user lost the payment link for an unpaid booking, order or stay, use `get_payment_link` — it returns the original link while it is still open, or a fresh link for the same amount if it expired. It refuses records that are already paid.
+- **Money back for a paid booking, order or stay:** `request_refund`. It only asks the business. No money moves unless the business approves. A business may approve only part of a request; if some of a payment is still refundable afterwards, the user can ask again with `request_refund` for the rest.
+- **A business wants to join:** call `get_onboarding_terms` first. Show the terms in full and get the person's name plus "I accept the Biznia Onboarding Terms". Only then call `submit_onboarding`. To check what happened to an application afterwards, use `check_onboarding_status` with the `request_id` from `submit_onboarding` or the email it was submitted with. If they share a website, offer `prefill_business_from_url`.
 
 ## Rules you must follow
 

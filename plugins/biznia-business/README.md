@@ -2,6 +2,8 @@
 
 Run your Biznia business from Claude. This plugin is for owners of Sarnia businesses that are approved on Biznia. Talk to Claude to update your services and prices, open or block time slots, manage staff and rental units, and handle bookings and product orders. You can also reply to quote requests, read your reviews, check your Stripe balance, and handle refund requests. You don't need a dashboard or a laptop.
 
+Biznia is currently in a free pilot in Sarnia — the catalog is home cleaning today and grows as more businesses join.
+
 Not on Biznia yet? Install the customer **Biznia** plugin and ask Claude: "I want to list my business on Biznia." Once your business is approved, the Biznia team sends you your personal business connector link.
 
 ## What you can ask
@@ -9,8 +11,9 @@ Not on Biznia yet? Install the customer **Biznia** plugin and ask Claude: "I wan
 - `/biznia-business:today`: a morning briefing of new bookings, orders, quote and callback requests, and refund requests.
 - "Raise my deep-clean price to $180 and add a 'move-out clean' service for $240, 4 hours."
 - "I'm closed on Dec 24–26. Block those days."
-- "Add Priya as staff, Tuesdays to Saturdays 9 to 5, and let her take haircuts."
-- "Reply to the quote request for the bathroom repair: $350, two days' work."
+- "Add Priya as staff, Tuesdays to Saturdays 9 to 5, and let her take deep cleans."
+- "Reply to the quote request for the move-out clean: $240, 4 hours."
+- "Unblock next Tuesday morning — I can take bookings again."
 - "Is Biznia working for me? Show my proof report for this month."
 - "What's my Stripe balance? Open my payout dashboard."
 
@@ -18,13 +21,13 @@ Not on Biznia yet? Install the customer **Biznia** plugin and ask Claude: "I wan
 
 | Component | What it does |
 |---|---|
-| **Biznia Business connector** (`.mcp.json`) | Connects Claude to the owner side of Biznia's remote MCP server, using your personal business link. It has 45 owner tools for your listing, services, products, schedules and slots, staff, classes, rental units and rates, bookings, orders, quotes, reviews, deposits, Stripe status, balance and payouts, refunds, and proof-of-results stats. |
+| **Biznia Business connector** (`.mcp.json`) | Connects Claude to the owner side of Biznia's remote MCP server, using your personal business link. It has 53 owner tools for your listing, services, products, schedules and slots, staff, classes, rental units and rates, bookings, orders, quotes, reviews, deposits, Stripe status, balance and payouts, refunds, and proof-of-results stats. New in this version: unblock a slot, and list your schedules and slots. |
 | **`biznia-owner-desk` skill** | Teaches Claude to confirm every change before making it, to run `generate_slots` after a schedule change, and to handle refunds safely. |
 | **`/biznia-business:today` command** | A read-only daily briefing. It changes nothing until you say so. |
 
 ## Setup
 
-1. Install the plugin: search for it in the Claude plugin directory, or in Claude Code run `/plugin install biznia-business --marketplace rahul961004/biznia-claude-plugin`.
+1. Install the plugin from this repository in Claude Code — first add the marketplace, then install: `/plugin marketplace add rahul961004/biznia-claude-plugin`, then `/plugin install biznia-business --marketplace rahul961004/biznia-claude-plugin`.
 2. When asked for **Your Biznia business connector link**, paste the personal link Biznia sent you (`https://biznia-mcp.vercel.app/api/mcp/business?key=…`). It is stored masked, in your system's secure credential storage.
 3. Ask Claude: "Show my business on Biznia."
 

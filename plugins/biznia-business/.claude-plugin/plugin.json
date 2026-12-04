@@ -1,7 +1,7 @@
 {
   "name": "biznia-business",
   "displayName": "Biznia for Business",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Run your Biznia listing from Claude: manage services, prices, schedules, staff, products, rentals, bookings, orders, quotes, reviews, refunds and Stripe payouts for your Sarnia business.",
   "author": {
     "name": "Biznia",

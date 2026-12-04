@@ -1,8 +1,8 @@
 {
   "name": "biznia",
   "displayName": "Biznia",
-  "version": "1.0.0",
-  "description": "Find, price and book local services, order from local shops, and rent rooms by the night in Sarnia, Ontario — real businesses, real prices and live availability, booked right inside Claude.",
+  "version": "1.1.0",
+  "description": "Find, price and book local services in Sarnia, Ontario — real businesses, real prices and live availability, booked right inside Claude. Currently in a free pilot: home cleaning today, with more services to come.",
   "author": {
     "name": "Biznia",
     "url": "https://biznia.ca"
@@ -15,9 +15,7 @@
     "booking",
     "sarnia",
     "ontario",
-    "home-services",
-    "local-shopping",
-    "rentals"
+    "home-services"
   ],
   "icon": "./icon.png",
   "documentationUrl": "https://biznia.ca/support",
