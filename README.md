@@ -11,6 +11,10 @@ These are the official [Biznia](https://biznia.ca) plugins for Claude. Biznia is
 
 Both plugins connect Claude to Biznia's remote MCP server at `https://biznia-mcp.vercel.app`. They run nothing on your computer: no scripts, hooks or local servers.
 
+## What the tools can do
+
+These servers' tools take real actions, not only reads. The customer `biznia` tools can book, place orders, take payment through Stripe links, cancel bookings and orders, send quote, callback and refund requests, and publish reviews. The owner `biznia-business` tools can change the live listing and prices, send quotes and customer emails, cancel stays and bookings, issue Stripe refunds, deactivate services and staff, and change staff and upload-link access. Each plugin's README lists every such tool.
+
 ## Install
 
 **In Claude Code, from this repository:**

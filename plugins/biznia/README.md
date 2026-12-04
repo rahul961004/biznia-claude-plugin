@@ -19,6 +19,19 @@ Book real local businesses in Sarnia, Ontario without leaving Claude. Biznia lis
 | **Biznia connector** (`.mcp.json`) | Connects Claude to Biznia's remote MCP server at `https://biznia-mcp.vercel.app/api/mcp`. It has 38 customer tools for search, availability, booking, orders, quotes, rentals, reviews (including your own reviews), refund requests, payment-link recovery and business onboarding. |
 | **`sarnia-local-booking` skill** | Teaches Claude the booking flow: which tool to use, what to ask the customer, and the safety rules — plus the review flow (leaving, editing and listing your own reviews). Claude always confirms the price and time before booking, never invents prices or availability, and takes payment only through Stripe. |
 
+## What the server's tools can do
+
+The Biznia server's tools act for you, not only read. In plain words, they can:
+
+- **Pay:** `book_service`, `book_recurring_service`, `book_seats`, `book_series`, `book_stay` and `place_order` create real bookings, stays and orders and can charge you (in full or a deposit) through a Stripe payment link. `get_payment_link` gets the payment link again, and `accept_quote` accepts a business's price and books the job.
+- **Cancel:** `cancel_booking`, `cancel_order`, `cancel_stay` and `cancel_recurring_series` cancel your own bookings, orders, stays and repeating services. `decline_quote` turns down a quote.
+- **Send:** `request_quote`, `request_callback` and `request_refund` send your request and contact details to the business. Booking tools send your name, phone and address to the business, and Biznia emails you a confirmation. `submit_onboarding` sends a business application to Biznia.
+- **Publish:** `write_review` and `edit_review` publish or change your review, and `review_photo_decision` publishes or withdraws its photo, on the business's public page.
+- **Fetch:** `prefill_business_from_url` fetches a web page you give it.
+- **Delete and change access:** no tool deletes your account or data, and no tool changes anyone's access.
+
+Every other tool only reads: search, availability, business details, staff lists, onboarding terms and status, and your own bookings, orders, stays, quotes, reviews and refund requests. Claude confirms the item, time and total price with you before any tool that books, pays, cancels, sends or publishes.
+
 ## Setup
 
 1. Install the plugin from this repository in Claude Code — first add the marketplace, then install: `/plugin marketplace add rahul961004/biznia-claude-plugin`, then `/plugin install biznia --marketplace rahul961004/biznia-claude-plugin`.

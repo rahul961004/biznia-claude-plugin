@@ -9,16 +9,26 @@
     {
       "name": "biznia",
       "source": "./plugins/biznia",
-      "description": "Find, price and book local services in Sarnia, Ontario — currently home cleaning in a free pilot, with more services to come.",
+      "description": "Find, book and pay for local services in Sarnia, Ontario; can place bookings and orders, cancel them, send quote and refund requests, and post reviews.",
       "category": "productivity",
-      "tags": ["local-services", "booking", "sarnia"]
+      "tags": [
+        "local-services",
+        "booking",
+        "sarnia"
+      ],
+      "version": "1.1.1"
     },
     {
       "name": "biznia-business",
       "source": "./plugins/biznia-business",
-      "description": "For Biznia business owners: manage your listing, schedule, staff, bookings, orders, quotes, refunds and Stripe payouts from Claude.",
+      "description": "For Biznia business owners: manage your live listing, bookings and orders; can send quotes and emails, cancel stays, issue Stripe refunds and change staff access.",
       "category": "productivity",
-      "tags": ["small-business", "booking-management", "sarnia"]
+      "tags": [
+        "small-business",
+        "booking-management",
+        "sarnia"
+      ],
+      "version": "1.1.1"
     }
   ]
 }
