@@ -1,8 +1,8 @@
 {
   "name": "biznia-business",
   "displayName": "Biznia for Business",
-  "version": "1.3.0",
-  "description": "Run your Biznia business from Claude; its tools can change your live listing and prices, send quotes and customer emails, send close/transfer and support requests to Biznia, cancel stays, issue real Stripe refunds, and add or deactivate staff and change your upload-link access.",
+  "version": "1.4.0",
+  "description": "Run your Biznia business from Claude; its tools can change your live listing and prices, send quotes and customer emails, send close/transfer, support and review reports to Biznia, change alert-email settings, cancel stays, issue real Stripe refunds, and add or deactivate staff and change your upload-link access.",
   "author": {
     "name": "Biznia",
     "url": "https://biznia.ca"
