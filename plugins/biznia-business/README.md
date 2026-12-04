@@ -21,7 +21,7 @@ Not on Biznia yet? Install the customer **Biznia** plugin and ask Claude: "I wan
 
 | Component | What it does |
 |---|---|
-| **Biznia Business connector** (`.mcp.json`) | Connects Claude to the owner side of Biznia's remote MCP server, at one fixed address, `https://biznia-mcp.vercel.app/api/mcp/business`, with Biznia sign-in. It has 53 owner tools for your listing, services, products, schedules and slots, staff, classes, rental units and rates, bookings, orders, quotes, reviews, deposits, Stripe status, balance and payouts, refunds, and proof-of-results stats. New in this version: unblock a slot, and list your schedules and slots. |
+| **Biznia Business connector** (`.mcp.json`) | Connects Claude to the owner side of Biznia's remote MCP server, at one fixed address, `https://biznia-mcp.vercel.app/api/mcp/business`, with Biznia sign-in. It has 61 owner tools for your listing, services, products, schedules and slots, staff, classes, rental units and rates, bookings (with date, status and payment filters), your customer directory, orders, quotes, reviews, deposits, Stripe status, balance, payouts and transactions, refunds, proof-of-results stats, switching between your businesses, and Biznia support. New in this version: unblock a slot, and list your schedules and slots. |
 | **`biznia-owner-desk` skill** | Teaches Claude to confirm every change before making it, to run `generate_slots` after a schedule change, and to handle refunds safely. |
 | **`/biznia-business:today` command** | A read-only daily briefing. It changes nothing until you say so. |
 
@@ -31,12 +31,12 @@ The Biznia Business server's tools change your live business, and customers see 
 
 - **Pay and refund:** `refund_payment` and `approve_refund` send real refunds to customers through Stripe, in full or in part. `decline_refund` refuses a refund request. `connect_stripe` starts Stripe onboarding, and `set_deposit_policy` sets what customers are charged at booking.
 - **Cancel:** `cancel_stay` cancels a customer's stay at your property. `set_booking_status` and `set_order_status` change customer bookings and orders, including cancelling them. `set_quote_request_status` marks quote and callback requests handled.
-- **Send:** `send_quote` sends a price to a customer, `request_review` emails a customer asking for a review, and `set_booking_status` emails the customer when you mark a booking completed or cancelled.
-- **Publish:** `update_business_profile`, `add_service`, `update_service`, `add_product`, `update_product`, `add_unit`, `set_rate_calendar`, `set_schedule`, `generate_slots`, `block_slot`, `unblock_slot`, `set_slot_capacity`, `define_intake_questions` and `assign_service_staff` change what customers see and can book. `reply_to_review` publishes your public reply to a review.
+- **Send:** `send_quote` sends a price to a customer, `request_review` emails a customer asking for a review, `set_booking_status` emails the customer when you mark a booking completed, cancelled or no-show, `contact_biznia_support` sends your message to Biznia support, and `request_business_change` sends Biznia a request to close your business or transfer it to a new owner (nothing changes until Biznia acts on it).
+- **Publish:** `update_business_profile`, `add_service`, `update_service`, `add_product`, `update_product`, `add_unit`, `update_unit`, `set_rate_calendar`, `set_schedule`, `generate_slots`, `block_slot`, `unblock_slot`, `set_slot_capacity`, `define_intake_questions` and `assign_service_staff` change what customers see and can book. `reply_to_review` publishes your public reply to a review.
 - **Delete (by deactivating):** `set_service_active`, `set_product_active`, `set_unit_active` and `set_staff_active` take items and staff off your listing. Nothing is permanently deleted.
-- **Change access:** `add_staff`, `set_staff_active` and `set_staff_schedule` add, remove or reschedule bookable staff. `rotate_upload_link` replaces your photo upload link, and the old link stops working.
+- **Change access:** `add_staff`, `update_staff`, `set_staff_active` and `set_staff_schedule` add, rename, remove or reschedule bookable staff. `switch_business` changes which of your businesses the tools act on. `rotate_upload_link` replaces your photo upload link, and the old link stops working.
 
-Every other tool only reads: your business, services, products, units, schedules, slots, staff, bookings, orders, quote and refund requests, reviews, attendees, uploads, upload link, Stripe status and balance, payout link and proof report. Claude must show you the change and get your yes before any tool that pays, refunds, cancels, sends, publishes or changes access.
+Every other tool only reads: your business, your businesses list, your customers, services, products, units, schedules, slots, staff, bookings, orders, quote and refund requests, reviews, attendees, uploads, upload link, Stripe status and balance, payouts and transactions, payout link and proof report. Claude must show you the change and get your yes before any tool that pays, refunds, cancels, sends, publishes or changes access.
 
 ## Setup
 

@@ -1,6 +1,6 @@
 ---
 name: biznia-owner-desk
-description: Use when a business owner asks about their own business on Biznia — their listing, services and prices, schedule and slots, staff, products and stock, rental units and nightly rates, booking inbox, product orders, quote or callback requests, reviews, deposit policy, Stripe payments, balance and payouts, refunds and refund requests, or "is Biznia working for me?" proof and stats. Its tools can change the live listing and prices, send quotes and review-request emails, cancel stays and bookings, issue real Stripe refunds, deactivate services and staff, and change staff and upload-link access.
+description: Use when a business owner asks about their own business on Biznia — their listing, services and prices, schedule and slots, staff, products and stock, rental units and nightly rates, booking inbox (filter by day, status, unpaid), customer directory, product orders, quote or callback requests, reviews, deposit policy, Stripe payments, balance and payouts, refunds and refund requests, or "is Biznia working for me?" proof and stats. Its tools can change the live listing and prices, switch between the owner's businesses, send close/transfer and support requests to Biznia, send quotes and review-request emails, cancel stays and bookings, issue real Stripe refunds, deactivate services and staff, and change staff and upload-link access.
 ---
 
 # Running a Biznia business from Claude
