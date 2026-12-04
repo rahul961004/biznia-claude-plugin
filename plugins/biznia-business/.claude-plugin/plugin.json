@@ -1,7 +1,7 @@
 {
   "name": "biznia-business",
   "displayName": "Biznia for Business",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Run your Biznia business from Claude; its tools can change your live listing and prices, send quotes and customer emails, cancel stays, issue real Stripe refunds, and add or deactivate staff and change your upload-link access.",
   "author": {
     "name": "Biznia",
@@ -22,14 +22,5 @@
   "documentationUrl": "https://biznia.ca/support",
   "supportUrl": "https://biznia.ca/support",
   "privacyPolicyUrl": "https://biznia.ca/privacy",
-  "termsOfServiceUrl": "https://biznia.ca/terms",
-  "userConfig": {
-    "business_link": {
-      "type": "string",
-      "title": "Your Biznia business connector link",
-      "description": "The personal connector link Biznia sent you when your business was approved (it starts with https://biznia-mcp.vercel.app/api/mcp/business?key=). Keep it private — it gives access to your business.",
-      "required": true,
-      "sensitive": true
-    }
-  }
+  "termsOfServiceUrl": "https://biznia.ca/terms"
 }

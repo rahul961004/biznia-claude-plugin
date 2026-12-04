@@ -4,7 +4,7 @@ Run your Biznia business from Claude. This plugin is for owners of Sarnia busine
 
 Biznia is currently in a free pilot in Sarnia — the catalog is home cleaning today and grows as more businesses join.
 
-Not on Biznia yet? Install the customer **Biznia** plugin and ask Claude: "I want to list my business on Biznia." Once your business is approved, the Biznia team sends you your personal business connector link.
+Not on Biznia yet? Install the customer **Biznia** plugin and ask Claude: "I want to list my business on Biznia." Once your business is approved, you sign in with your Biznia account.
 
 ## What you can ask
 
@@ -21,7 +21,7 @@ Not on Biznia yet? Install the customer **Biznia** plugin and ask Claude: "I wan
 
 | Component | What it does |
 |---|---|
-| **Biznia Business connector** (`.mcp.json`) | Connects Claude to the owner side of Biznia's remote MCP server, using your personal business link. It has 53 owner tools for your listing, services, products, schedules and slots, staff, classes, rental units and rates, bookings, orders, quotes, reviews, deposits, Stripe status, balance and payouts, refunds, and proof-of-results stats. New in this version: unblock a slot, and list your schedules and slots. |
+| **Biznia Business connector** (`.mcp.json`) | Connects Claude to the owner side of Biznia's remote MCP server, at one fixed address, `https://biznia-mcp.vercel.app/api/mcp/business`, with Biznia sign-in. It has 53 owner tools for your listing, services, products, schedules and slots, staff, classes, rental units and rates, bookings, orders, quotes, reviews, deposits, Stripe status, balance and payouts, refunds, and proof-of-results stats. New in this version: unblock a slot, and list your schedules and slots. |
 | **`biznia-owner-desk` skill** | Teaches Claude to confirm every change before making it, to run `generate_slots` after a schedule change, and to handle refunds safely. |
 | **`/biznia-business:today` command** | A read-only daily briefing. It changes nothing until you say so. |
 
@@ -41,10 +41,11 @@ Every other tool only reads: your business, services, products, units, schedules
 ## Setup
 
 1. Install the plugin from this repository in Claude Code — first add the marketplace, then install: `/plugin marketplace add rahul961004/biznia-claude-plugin`, then `/plugin install biznia-business --marketplace rahul961004/biznia-claude-plugin`.
-2. When asked for **Your Biznia business connector link**, paste the personal link Biznia sent you (`https://biznia-mcp.vercel.app/api/mcp/business?key=…`). It is stored masked, in your system's secure credential storage.
-3. Ask Claude: "Show my business on Biznia."
+2. Run `/mcp`, choose **biznia-business** and sign in with your Biznia account (the same email and password as the Biznia website). New to Biznia? Choose "Create your account" on the sign-in page.
+3. The first time only, if your account is not linked to your business yet, paste the setup link Biznia sent you when your business was approved. If you own more than one business, choose the one to manage.
+4. Ask Claude: "Show my business on Biznia."
 
-Treat that link like a password: anyone who has it can manage your business. If it leaks, contact Biznia support to revoke it and get a new one.
+Your sign-in reaches only the business your account owns. To switch businesses, sign in again and choose the other one. Older personal connector links (`…/api/mcp/business?key=…`) keep working for now while owners move to sign-in.
 
 ## How it handles money
 
@@ -55,7 +56,7 @@ Treat that link like a password: anyone who has it can manage your business. If 
 ## What this plugin runs, sends and fetches
 
 - **Runs:** nothing on your computer. It contains no scripts, hooks or local servers.
-- **Sends:** your requests and the changes you approve go to the Biznia server (`biznia-mcp.vercel.app`, operated by Biznia), authenticated with your personal link. Biznia uses Supabase to store data, Stripe for payments and refunds, and Resend for notification emails.
+- **Sends:** your requests and the changes you approve go to the Biznia server (`biznia-mcp.vercel.app`, operated by Biznia), authenticated with your Biznia sign-in. Biznia uses Supabase to store data, Stripe for payments and refunds, and Resend for notification emails.
 - **Fetches:** your business's listings, bookings, orders, requests, reviews and stats from Biznia, and your Stripe status and balance through Biznia.
 - Biznia does not read your Claude chat history, memory or files.
 
