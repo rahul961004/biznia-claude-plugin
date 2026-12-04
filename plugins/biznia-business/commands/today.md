@@ -1,5 +1,5 @@
 ---
-description: Get today's briefing for your Biznia business — new bookings, orders, quote and callback requests, and refund requests waiting on you.
+description: Get today's briefing for your Biznia business — new bookings, orders, quote and callback requests, and refund requests waiting on you. Read-only: it sends, pays and changes nothing.
 ---
 
 Give me today's briefing for my Biznia business.

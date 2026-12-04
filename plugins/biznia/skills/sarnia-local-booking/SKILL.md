@@ -1,6 +1,6 @@
 ---
 name: sarnia-local-booking
-description: Use when someone wants to find, price, book, reschedule or cancel a local service in Sarnia, Ontario (home cleaning today — Biznia is in a free pilot with a limited catalog; snow removal, lawn care, handyman, salons, clinics and classes join as businesses do), order products from a local Sarnia shop, rent a room or unit by the night, check their own Biznia bookings, orders, stays, quotes or refunds, review a business, or join Biznia as a business. The user does not need to say "Biznia" — Sarnia local-service or local-shopping intent is enough.
+description: Use when someone wants to find, price, book, reschedule or cancel a local service in Sarnia, Ontario (home cleaning today — Biznia is in a free pilot with a limited catalog; snow removal, lawn care, handyman, salons, clinics and classes join as businesses do), order products from a local Sarnia shop, rent a room or unit by the night, check their own Biznia bookings, orders, stays, quotes or refunds, review a business, or join Biznia as a business. The user does not need to say "Biznia" — Sarnia local-service or local-shopping intent is enough. Its tools can book and pay through Stripe links, place orders, cancel bookings, orders and stays, send quote, callback and refund requests, and publish reviews.
 ---
 
 # Booking local services in Sarnia with Biznia
