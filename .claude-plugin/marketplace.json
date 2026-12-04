@@ -9,26 +9,26 @@
     {
       "name": "biznia",
       "source": "./plugins/biznia",
-      "description": "Find, book and pay for local services in Sarnia, Ontario; can place bookings and orders, cancel them, send quote, refund and account-deletion requests, update your account, and post reviews.",
+      "description": "Find, book and pay for local services in Sarnia, Ontario; can place bookings and orders, cancel or move them, pay balances, send quote, refund, support and account-deletion requests, update your account, and post reviews.",
       "category": "productivity",
       "tags": [
         "local-services",
         "booking",
         "sarnia"
       ],
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "name": "biznia-business",
       "source": "./plugins/biznia-business",
-      "description": "For Biznia business owners: manage your live listing, bookings and orders; can send quotes and emails, cancel stays, issue Stripe refunds and change staff access.",
+      "description": "For Biznia business owners: manage your live listing, bookings and orders; can send quotes and emails, send close/transfer requests to Biznia, cancel stays, issue Stripe refunds and change staff access.",
       "category": "productivity",
       "tags": [
         "small-business",
         "booking-management",
         "sarnia"
       ],
-      "version": "1.2.1"
+      "version": "1.3.0"
     }
   ]
 }

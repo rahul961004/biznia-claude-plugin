@@ -16,16 +16,16 @@ Book real local businesses in Sarnia, Ontario without leaving Claude. Biznia lis
 
 | Component | What it does |
 |---|---|
-| **Biznia connector** (`.mcp.json`) | Connects Claude to Biznia's remote MCP server at `https://biznia-mcp.vercel.app/api/mcp`. It has 42 customer tools for search, availability, booking, orders, quotes, rentals, reviews (including your own reviews), refund requests, payment-link recovery, business onboarding, and your own account (view, update, export, request deletion). |
+| **Biznia connector** (`.mcp.json`) | Connects Claude to Biznia's remote MCP server at `https://biznia-mcp.vercel.app/api/mcp`. It has 45 customer tools for search, availability, booking, orders, quotes, rentals, reviews (including your own reviews), refund requests, payment-link recovery, paying a balance, moving a booking, Biznia support, business onboarding, and your own account (view, update, export, request deletion). |
 | **`sarnia-local-booking` skill** | Teaches Claude the booking flow: which tool to use, what to ask the customer, and the safety rules — plus the review flow (leaving, editing and listing your own reviews). Claude always confirms the price and time before booking, never invents prices or availability, and takes payment only through Stripe. |
 
 ## What the server's tools can do
 
 The Biznia server's tools act for you, not only read. In plain words, they can:
 
-- **Pay:** `book_service`, `book_recurring_service`, `book_seats`, `book_series`, `book_stay` and `place_order` create real bookings, stays and orders and can charge you (in full or a deposit) through a Stripe payment link. `get_payment_link` gets the payment link again, and `accept_quote` accepts a business's price and books the job.
-- **Cancel:** `cancel_booking`, `cancel_order`, `cancel_stay` and `cancel_recurring_series` cancel your own bookings, orders, stays and repeating services. Cancelling a booking emails the business and you; cancelling a paid booking also sends a refund request to the business (you can skip that). `decline_quote` turns down a quote.
-- **Send:** `request_quote`, `request_callback` and `request_refund` send your request and contact details to the business. Booking tools send your name, phone and address to the business, and Biznia emails you a confirmation. `submit_onboarding` sends a business application to Biznia. `delete_my_account` sends an account-deletion request to Biznia.
+- **Pay:** `book_service`, `book_recurring_service`, `book_seats`, `book_series`, `book_stay` and `place_order` create real bookings, stays and orders and can charge you (in full or a deposit) through a Stripe payment link. `get_payment_link` gets the payment link again, `pay_balance` gives a Stripe link to pay the rest after a deposit, and `accept_quote` accepts a business's price and books the job.
+- **Cancel:** `cancel_booking`, `cancel_order`, `cancel_stay` and `cancel_recurring_series` cancel your own bookings, orders, stays and repeating services. Cancelling a booking emails the business and you; cancelling a paid booking also sends a refund request to the business (you can skip that). `reschedule_booking` moves a booking to another time and emails you and the business. `decline_quote` turns down a quote.
+- **Send:** `request_quote`, `request_callback` and `request_refund` send your request and contact details to the business. Booking tools send your name, phone and address to the business, and Biznia emails you a confirmation. `submit_onboarding` sends a business application to Biznia. `delete_my_account` sends an account-deletion request to Biznia. `contact_biznia_support` sends your message and account email to Biznia support.
 - **Publish:** `write_review` and `edit_review` publish or change your review, and `review_photo_decision` publishes or withdraws its photo, on the business's public page.
 - **Fetch:** `prefill_business_from_url` fetches a web page you give it.
 - **Change your account:** `update_my_profile` changes the name and phone on your Biznia account.
