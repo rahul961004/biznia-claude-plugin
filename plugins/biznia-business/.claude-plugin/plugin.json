@@ -1,7 +1,7 @@
 {
   "name": "biznia-business",
   "displayName": "Biznia for Business",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Run your Biznia business from Claude; its tools can change your live listing and prices, send quotes and customer emails, cancel stays, issue real Stripe refunds, and add or deactivate staff and change your upload-link access.",
   "author": {
     "name": "Biznia",

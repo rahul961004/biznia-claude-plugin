@@ -9,14 +9,14 @@
     {
       "name": "biznia",
       "source": "./plugins/biznia",
-      "description": "Find, book and pay for local services in Sarnia, Ontario; can place bookings and orders, cancel them, send quote and refund requests, and post reviews.",
+      "description": "Find, book and pay for local services in Sarnia, Ontario; can place bookings and orders, cancel them, send quote, refund and account-deletion requests, update your account, and post reviews.",
       "category": "productivity",
       "tags": [
         "local-services",
         "booking",
         "sarnia"
       ],
-      "version": "1.1.1"
+      "version": "1.2.0"
     },
     {
       "name": "biznia-business",
@@ -28,7 +28,7 @@
         "booking-management",
         "sarnia"
       ],
-      "version": "1.2.0"
+      "version": "1.2.1"
     }
   ]
 }
