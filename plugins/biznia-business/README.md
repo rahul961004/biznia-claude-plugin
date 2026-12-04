@@ -31,7 +31,7 @@ The Biznia Business server's tools change your live business, and customers see 
 
 - **Pay and refund:** `refund_payment` and `approve_refund` send real refunds to customers through Stripe, in full or in part. `decline_refund` refuses a refund request. `connect_stripe` starts Stripe onboarding, and `set_deposit_policy` sets what customers are charged at booking.
 - **Cancel:** `cancel_stay` cancels a customer's stay at your property. `set_booking_status` and `set_order_status` change customer bookings and orders, including cancelling them. `set_quote_request_status` marks quote and callback requests handled.
-- **Send:** `send_quote` sends a price to a customer, `request_review` emails a customer asking for a review.
+- **Send:** `send_quote` sends a price to a customer, `request_review` emails a customer asking for a review, and `set_booking_status` emails the customer when you mark a booking completed or cancelled.
 - **Publish:** `update_business_profile`, `add_service`, `update_service`, `add_product`, `update_product`, `add_unit`, `set_rate_calendar`, `set_schedule`, `generate_slots`, `block_slot`, `unblock_slot`, `set_slot_capacity`, `define_intake_questions` and `assign_service_staff` change what customers see and can book. `reply_to_review` publishes your public reply to a review.
 - **Delete (by deactivating):** `set_service_active`, `set_product_active`, `set_unit_active` and `set_staff_active` take items and staff off your listing. Nothing is permanently deleted.
 - **Change access:** `add_staff`, `set_staff_active` and `set_staff_schedule` add, remove or reschedule bookable staff. `rotate_upload_link` replaces your photo upload link, and the old link stops working.
