@@ -39,7 +39,6 @@ Every other tool only reads: search, availability, business details, staff lists
 2. Open the plugin's **Connectors** tab and connect **Biznia**.
 3. Sign in on the Biznia page that opens, or create a free account there. You can search without signing in. Booking, ordering and viewing your own records need an account.
 
-If you already added Biznia as a custom connector, remove it so Claude doesn't see the same tools twice.
 
 ## How it handles money
 

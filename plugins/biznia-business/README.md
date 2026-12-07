@@ -4,7 +4,7 @@ Run your Biznia business from Claude. This plugin is for owners of Sarnia busine
 
 Biznia is currently in a free pilot in Sarnia — the catalog is home cleaning today and grows as more businesses join.
 
-Not on Biznia yet? Install the customer **Biznia** plugin and ask Claude: "I want to list my business on Biznia." Once your business is approved, you sign in with your Biznia account.
+This plugin is for businesses already approved on Biznia. Once your business is approved, you sign in with your Biznia account.
 
 ## What you can ask
 
@@ -42,10 +42,9 @@ Every other tool only reads: your business, your businesses list, your customers
 
 1. Install the plugin from this repository in Claude Code — first add the marketplace, then install: `/plugin marketplace add rahul961004/biznia-claude-plugin`, then `/plugin install biznia-business --marketplace rahul961004/biznia-claude-plugin`.
 2. Run `/mcp`, choose **biznia-business** and sign in with your Biznia account (the same email and password as the Biznia website). New to Biznia? Choose "Create your account" on the sign-in page.
-3. The first time only, if your account is not linked to your business yet, paste the setup link Biznia sent you when your business was approved. If you own more than one business, choose the one to manage.
-4. Ask Claude: "Show my business on Biznia."
+3. Ask Claude: "Show my business on Biznia."
 
-Your sign-in reaches only the business your account owns. To switch businesses, sign in again and choose the other one. Older personal connector links (`…/api/mcp/business?key=…`) keep working for now while owners move to sign-in.
+Your sign-in reaches only the business your account owns. To switch businesses, sign in again and choose the other one.
 
 ## How it handles money
 
