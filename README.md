@@ -6,14 +6,14 @@ These are the official [Biznia](https://biznia.ca) plugins for Claude. Biznia is
 
 | Plugin | For | What it does |
 |---|---|---|
-| [`biznia`](plugins/biznia) | Customers | Find, price and book local services (home cleaning in the pilot today); its tools can send quote, callback, refund, support and account-deletion requests, publish reviews, pay through Stripe Checkout links, cancel or reschedule bookings, and update your profile and booking details. |
+| [`biznia`](plugins/biznia) | Customers | Find, price and book local services (home cleaning in the pilot today); its tools can send quote, callback, refund, support and account-deletion requests, publish reviews, pay through Stripe Checkout links, cancel or reschedule bookings, update your profile and booking details, and link your account to a business you own by an emailed code. |
 | [`biznia-business`](plugins/biznia-business) | Business owners on Biznia | Manage your listing, prices, schedule, staff, rentals, bookings, orders, quotes, reviews, refunds and Stripe payouts; its tools can send quotes and customer emails, publish listing changes and review replies, delete by deactivating services, products, units and staff, pay Stripe refunds, and change staff and upload-link access. |
 
 Both plugins connect Claude to Biznia's remote MCP server at `https://biznia-mcp.vercel.app`. They run nothing on your computer: no scripts, hooks or local servers.
 
 ## What the tools can do
 
-These servers' tools take real actions, not only reads. The customer `biznia` tools can book, place orders, pay through Stripe Checkout links, pay a balance after a deposit, cancel or reschedule bookings, orders and stays, send quote, callback, refund, support and account-deletion requests, publish and edit reviews, request review removal, update the signed-in customer's profile and booking details, and export the customer's own data. Account deletion is request-only; the tool does not delete the account itself. The owner `biznia-business` tools can change and publish the live listing and prices, publish review replies, send quotes, customer emails and Biznia requests, cancel stays and bookings, pay Stripe refunds, delete by deactivating services, products, units and staff, and change staff and upload-link access. Each plugin's README lists every such tool.
+These servers' tools take real actions, not only reads. The customer `biznia` tools can book, place orders, pay through Stripe Checkout links, pay a balance after a deposit, cancel or reschedule bookings, orders and stays, send quote, callback, refund, support and account-deletion requests, publish and edit reviews, request review removal, update the signed-in customer's profile and booking details, export the customer's own data, and link the signed-in account as owner of an existing business after a one-time code emailed to the business address on file is entered. Account deletion is request-only; the tool does not delete the account itself. The owner `biznia-business` tools can change and publish the live listing and prices, publish review replies, send quotes, customer emails and Biznia requests, cancel stays and bookings, pay Stripe refunds, delete by deactivating services, products, units and staff, and change staff and upload-link access. Each plugin's README lists every such tool.
 
 ## Install
 

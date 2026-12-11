@@ -9,14 +9,14 @@
     {
       "name": "biznia",
       "source": "./plugins/biznia",
-      "description": "Find, book and pay for local services in Sarnia, Ontario; its tools can place bookings and orders, cancel or reschedule them, pay through Stripe Checkout links and pay balances, send quote, callback, refund, support and account-deletion requests, publish and edit reviews, request review removal, update your profile and booking details, and export your data. Account deletion is request-only.",
+      "description": "Find, book and pay for local services in Sarnia, Ontario; its tools can place bookings and orders, cancel or reschedule them, pay through Stripe Checkout links and pay balances, send quote, callback, refund, support and account-deletion requests, publish and edit reviews, request review removal, update your profile and booking details, and export your data, and link your account to a business you own by a one-time code emailed to the business address on file. Account deletion is request-only.",
       "category": "productivity",
       "tags": [
         "local-services",
         "booking",
         "sarnia"
       ],
-      "version": "1.4.1"
+      "version": "1.5.0"
     },
     {
       "name": "biznia-business",

@@ -1,8 +1,8 @@
 {
   "name": "biznia",
   "displayName": "Biznia",
-  "version": "1.4.1",
-  "description": "Find, book and pay for local services in Sarnia, Ontario from Claude; its tools can place bookings and orders, take payment through Stripe links, cancel or move bookings (emailing the business, and filing a refund request for paid ones), pay a balance after a deposit, send quote, callback, refund and support requests, publish and edit reviews, request review removal, update your profile and booking details, export your data, and send an account-deletion request.",
+  "version": "1.5.0",
+  "description": "Find, book and pay for local services in Sarnia, Ontario from Claude; its tools can place bookings and orders, take payment through Stripe links, cancel or move bookings (emailing the business, and filing a refund request for paid ones), pay a balance after a deposit, send quote, callback, refund and support requests, publish and edit reviews, request review removal, update your profile and booking details, export your data, send an account-deletion request, and link your account to a business you own by a one-time code emailed to the business address on file.",
   "author": {
     "name": "Biznia",
     "url": "https://biznia.ca"
