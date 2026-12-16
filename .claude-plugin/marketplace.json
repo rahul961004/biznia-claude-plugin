@@ -21,14 +21,14 @@
     {
       "name": "biznia-business",
       "source": "./plugins/biznia-business",
-      "description": "For Biznia business owners: manage your live listing, bookings and orders; its tools can send quotes, customer emails and Biznia requests, publish listing changes and review replies, delete by deactivating services, products, units and staff, cancel stays and bookings, pay Stripe refunds, and change staff and upload-link access.",
+      "description": "For Sarnia business owners: join Biznia, then manage your live listing, bookings and orders; its tools can submit a business application, link your account to your business by a one-time code emailed to the business address on file, send quotes, customer emails and Biznia requests, publish listing changes and review replies, delete by deactivating services, products, units and staff, cancel stays and bookings, pay Stripe refunds, and change staff and upload-link access.",
       "category": "productivity",
       "tags": [
         "small-business",
         "booking-management",
         "sarnia"
       ],
-      "version": "1.4.1"
+      "version": "1.5.0"
     }
   ]
 }
