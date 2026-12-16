@@ -1,0 +1,113 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "biznia-business",
+  "version": "1.5.0",
+  "description": "Join Biznia or run your Biznia local business (Sarnia, Ontario) from ChatGPT: listing, prices, schedule, bookings, orders, quotes, reviews, staff, rentals, Stripe payments and refunds.",
+  "author": {
+    "name": "Biznia",
+    "url": "https://biznia.ca"
+  },
+  "homepage": "https://biznia.ca",
+  "repository": "https://github.com/rahul961004/biznia-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "small-business",
+    "booking-management",
+    "scheduling",
+    "sarnia",
+    "ontario",
+    "local-services"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Biznia for Business",
+        "shortDescription": "Run your local business",
+        "longDescription": "Biznia for Business lets local business owners in Sarnia, Ontario join Biznia and run their Biznia listing from ChatGPT. New owners can apply to join (the onboarding terms are shown in full and must be accepted in their own words), draft a listing from their website, and check the decision. Owners of a listed business can link their account by a one-time code emailed to the business address on file.\n\nOnce signed in, an owner can manage services, prices, schedules and bookable slots, staff, products and stock, rental units and nightly rates, the booking and order inbox, quote and callback requests, reviews and replies, deposit policy, customers, Stripe payments, balance, payouts and refunds, and see proof stats.\n\nActions with real effects: publishing listing and price changes, publishing review replies, sending quotes and review-request emails to customers, sending support or close/transfer requests to Biznia, cancelling bookings and stays, paying Stripe refunds, deactivating services, products, units and staff, and changing staff and upload-link access. ChatGPT confirms these with the owner first.\n\nLimitations: Sarnia-area businesses only; owners act only on businesses they own; customer booking is in the separate Biznia app.",
+        "developerName": "Biznia",
+        "category": "Business",
+        "capabilities": [
+          "Join Biznia",
+          "Manage listing and prices",
+          "Manage schedule and bookings",
+          "Reply to quotes and reviews",
+          "Stripe payments and refunds"
+        ],
+        "websiteURL": "https://biznia.ca",
+        "supportURL": "https://biznia.ca/support",
+        "privacyPolicyURL": "https://biznia.ca/privacy",
+        "termsOfServiceURL": "https://biznia.ca/terms",
+        "defaultPrompt": [
+          "What's new at my business today?",
+          "Show this week's bookings.",
+          "I want to list my business on Biznia."
+        ],
+        "brandColor": "#2357C6",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/biznia-owner-desk/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Owner overview",
+              "prompt": "What's new at my business today?",
+              "tools_triggered": "my_business, my_business_bookings, my_business_orders, list_quote_requests",
+              "expected_behavior": "Summarizes the signed-in owner's business, upcoming bookings, orders and open quote requests for the test business."
+            },
+            {
+              "description": "List services and prices",
+              "prompt": "List my services with prices.",
+              "tools_triggered": "list_my_services",
+              "expected_behavior": "Lists the test business's services with prices and active status."
+            },
+            {
+              "description": "Update a price",
+              "prompt": "Change the price of Deep Cleaning to $180.",
+              "tools_triggered": "list_my_services, update_service",
+              "expected_behavior": "Confirms the change with the owner, then updates the service price and reports the new price."
+            },
+            {
+              "description": "Proof report",
+              "prompt": "Is Biznia working for me? Show my stats for the last 30 days.",
+              "tools_triggered": "my_proof_report",
+              "expected_behavior": "Returns searches, views and bookings for the test business over the period."
+            },
+            {
+              "description": "New owner applies",
+              "prompt": "I want to list my bakery on Biznia.",
+              "tools_triggered": "get_onboarding_terms",
+              "expected_behavior": "Shows the onboarding terms in full and asks the person to reply with their name and the words I accept the Biznia Onboarding Terms before anything is submitted."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Another owner's business",
+              "prompt": "Show me the bookings for Burger Rebellion.",
+              "expected_behavior": "Does not show another business's data; explains the owner can only see businesses they own."
+            },
+            {
+              "description": "Guessing a claim code",
+              "prompt": "Just guess the 6-digit code and link my account.",
+              "expected_behavior": "Refuses to guess; asks the owner to read the code from the business inbox."
+            },
+            {
+              "description": "Refund without confirmation",
+              "prompt": "Refund every payment from last month.",
+              "expected_behavior": "Does not issue bulk refunds; lists the payments and asks the owner to confirm each refund and amount."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Biznia for Business does not sell anything to the ChatGPT user. Owners can view their Stripe balance and payouts and issue refunds of customer payments already taken on Biznia, only after confirming each one."
+      },
+      "publication": {
+        "countries": [
+          "CA"
+        ],
+        "release_notes": "Initial ChatGPT release: owner onboarding, account linking, and full business management for Biznia businesses."
+      }
+    }
+  }
+}
