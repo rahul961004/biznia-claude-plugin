@@ -9,26 +9,26 @@
     {
       "name": "biznia",
       "source": "./plugins/biznia",
-      "description": "Find, book and pay for local services in Sarnia, Ontario; its tools can place bookings and orders, cancel or reschedule them, pay through Stripe Checkout links and pay balances, send quote, callback, refund, support and account-deletion requests, publish and edit reviews, request review removal, update your profile and booking details, export your data, and link your account to a business you own by a one-time code emailed to the business address on file. Account deletion is request-only.",
+      "description": "Find, book and pay for local services in Sarnia, Ontario; its tools can place bookings and orders, cancel or reschedule them, pay through Stripe Checkout links and pay balances, apply business coupon codes, send quote, callback, refund, support and account-deletion requests, publish and edit reviews, request review removal, update your profile and booking details, export your data, and link your account to a business you own by a one-time code emailed to the business address on file. Account deletion is request-only.",
       "category": "productivity",
       "tags": [
         "local-services",
         "booking",
         "sarnia"
       ],
-      "version": "1.5.0"
+      "version": "1.6.0"
     },
     {
       "name": "biznia-business",
       "source": "./plugins/biznia-business",
-      "description": "For Sarnia business owners: join Biznia, then manage your live listing, bookings and orders; its tools can submit a business application, link your account to your business by a one-time code emailed to the business address on file, send quotes, customer emails and Biznia requests, publish listing changes and review replies, delete by deactivating services, products, units and staff, cancel stays and bookings, prepare customer refunds that you confirm on a Biznia page, and change staff and upload-link access.",
+      "description": "For Sarnia business owners: join Biznia, then manage your live listing, bookings and orders; its tools can submit a business application, link your account to your business by a one-time code emailed to the business address on file, send quotes, customer emails and Biznia requests, publish listing changes and review replies, delete by deactivating services, products, units and staff, cancel stays and bookings, prepare customer refunds that you confirm on a Biznia page, change staff, upload-link and booking-link access, publish and take down specials and events, create and turn off coupon codes, record acceptance of new terms, and open Stripe pages to start or manage the $19/month Biznia plan (no charge before April 10, 2027).",
       "category": "productivity",
       "tags": [
         "small-business",
         "booking-management",
         "sarnia"
       ],
-      "version": "1.5.1"
+      "version": "1.6.0"
     }
   ]
 }
