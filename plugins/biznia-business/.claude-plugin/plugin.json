@@ -1,8 +1,8 @@
 {
   "name": "biznia-business",
   "displayName": "Biznia for Business",
-  "version": "1.5.1",
-  "description": "Join Biznia or run your Biznia business from Claude; its tools can submit a business application to Biznia, link your account to a business you own by a one-time code emailed to the business address on file, publish changes to your live listing and prices, publish review replies, send quotes and customer emails, send close/transfer, support and review reports to Biznia, change alert-email settings, cancel stays and bookings, prepare customer refunds that you confirm on a Biznia page, delete by deactivating services, products, units and staff, and change staff and upload-link access.",
+  "version": "1.6.0",
+  "description": "Join Biznia or run your Biznia business from Claude; its tools can submit a business application to Biznia, link your account to a business you own by a one-time code emailed to the business address on file, publish changes to your live listing and prices, publish review replies, send quotes and customer emails, send close/transfer, support and review reports to Biznia, change alert-email settings, cancel stays and bookings, prepare customer refunds that you confirm on a Biznia page, delete by deactivating services, products, units and staff, change staff, upload-link and booking-link access, publish and take down time-limited specials and events, create, change and turn off coupon codes, record acceptance of Biznia's new terms, and open Stripe pages to start or manage the $19/month Biznia plan (no charge before April 10, 2027).",
   "author": {
     "name": "Biznia",
     "url": "https://biznia.ca"
