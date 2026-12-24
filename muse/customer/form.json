@@ -1,0 +1,56 @@
+{
+  "connector_name": "Biznia",
+  "company": "BizNia AI Inc.",
+  "product_website": "https://biznia.ca",
+  "icon": "muse/icon.png",
+  "payments": "accepts_payments",
+  "submitter_name": "RAHUL TYPES THIS: your name as on your government ID",
+  "work_email": "RAHUL TYPES THIS: your company email address",
+  "support": "support@biznia.ca",
+  "privacy_policy": "https://biznia.ca/privacy",
+  "terms": "https://biznia.ca/terms",
+  "connection_type": "Existing MCP",
+  "openapi": "Leave empty",
+  "example_prompts": [
+    {
+      "text": "Find a house cleaner in Sarnia, show me the price, and book Friday morning.",
+      "tools": [
+        "search_services",
+        "check_availability",
+        "book_service"
+      ]
+    },
+    {
+      "text": "What's happening in Sarnia this weekend?",
+      "tools": [
+        "whats_happening"
+      ]
+    },
+    {
+      "text": "Move my cleaning to next Tuesday.",
+      "tools": [
+        "my_bookings",
+        "check_availability",
+        "reschedule_booking"
+      ]
+    },
+    {
+      "text": "Order two candles from a local shop in Sarnia.",
+      "tools": [
+        "search_products",
+        "place_order"
+      ]
+    },
+    {
+      "text": "Show my bookings and tell me what I still need to pay.",
+      "tools": [
+        "my_bookings",
+        "my_payments"
+      ]
+    }
+  ],
+  "mcp_endpoint": "https://biznia-mcp.vercel.app/api/mcp",
+  "documentation": "https://github.com/rahul961004/biznia-claude-plugin/blob/main/muse/customer/TOOLS.md",
+  "access_requirements": "A free Biznia account is needed to book, order or see personal records. Searching and checking prices and times needs no account. There is no paid customer plan and Biznia adds no customer fee. Businesses are in the Sarnia-Lambton area of Ontario, Canada. Prices are in Canadian dollars and times are Eastern. The service is for people aged 16 and over. There is no published request limit; normal conversational use is expected.",
+  "anything_else": "Biznia is a booking platform for local businesses in Sarnia, Ontario, in a free pilot.\n\nHow a purchase works: the search, price, time, booking and confirmation all happen in the conversation. The booking exists, with its own number, as soon as the tool returns. If the business takes cards, the result also carries a Stripe link for that exact amount, because card details may only be entered on Stripe's page. The connector then reports the payment status in my_bookings, my_orders and my_stays. The local business is the seller and merchant of record.\n\nCharge-free testing: the test business has Stripe switched off, so every booking, order and stay completes with no payment. The reviewer guide covers every tool: https://github.com/rahul961004/biznia-claude-plugin/blob/main/muse/customer/REVIEWER-GUIDE.md\n\nThe server is hosted at biznia-mcp.vercel.app, which BizNia AI Inc. runs on Vercel. That is why the endpoint is not on biznia.ca.\n\nTwo tools cannot be completed by an outside tester by design. review_photo_decision works only for Biznia administrators and refuses everyone else. verify_business_claim needs a code that is sent to a business's own inbox."
+}
