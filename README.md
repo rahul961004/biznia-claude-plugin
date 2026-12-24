@@ -27,6 +27,10 @@ These servers' tools take real actions, not only reads. The customer `biznia` to
 
 Then connect Biznia from the plugin's Connectors tab, or run `/mcp`, and sign in with your Biznia account.
 
+## Other assistants
+
+The [`muse`](muse) folder holds the documents and form answers for the Muse connectors. [Tool documentation](muse/customer/TOOLS.md) covers every customer tool; [business tools](muse/business/TOOLS.md) are listed separately.
+
 ## Privacy, terms and support
 
 - Privacy policy: https://biznia.ca/privacy

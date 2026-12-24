@@ -1,0 +1,53 @@
+{
+  "connector_name": "Biznia for Business",
+  "company": "BizNia AI Inc.",
+  "product_website": "https://biznia.ca",
+  "icon": "muse/icon.png",
+  "payments": "accepts_payments",
+  "submitter_name": "RAHUL TYPES THIS: your name as on your government ID",
+  "work_email": "RAHUL TYPES THIS: your company email address",
+  "support": "support@biznia.ca",
+  "privacy_policy": "https://biznia.ca/privacy",
+  "terms": "https://biznia.ca/terms",
+  "connection_type": "Existing MCP",
+  "openapi": "Leave empty",
+  "example_prompts": [
+    {
+      "text": "Show today's bookings.",
+      "tools": [
+        "my_business_bookings"
+      ]
+    },
+    {
+      "text": "Raise my deep clean to $180 and open bookings for the next 30 days.",
+      "tools": [
+        "list_my_services",
+        "update_service",
+        "generate_slots"
+      ]
+    },
+    {
+      "text": "Make SAVE20 for 20% off until Sunday.",
+      "tools": [
+        "create_coupon"
+      ]
+    },
+    {
+      "text": "Any quote requests? Send the newest one a price of $250.",
+      "tools": [
+        "list_quote_requests",
+        "send_quote"
+      ]
+    },
+    {
+      "text": "How many customers found me through AI this month?",
+      "tools": [
+        "my_proof_report"
+      ]
+    }
+  ],
+  "mcp_endpoint": "https://biznia-mcp.vercel.app/api/mcp/business",
+  "documentation": "https://github.com/rahul961004/biznia-claude-plugin/blob/main/muse/business/TOOLS.md",
+  "access_requirements": "A free Biznia account and a business listed on Biznia. A new owner can apply through the connector; Biznia reviews each application before the owner tools work. Businesses must serve the Sarnia-Lambton area of Ontario, Canada. Biznia charges businesses nothing until April 10, 2027. From then: CAD $19 a month per business, plus 10% of a new customer's first booking, order or stay through Biznia (at most $25), 1% for a repeat customer (at most $5), and 0% through the business's own link. Card payments need the business's own Stripe account. Prices are in Canadian dollars and times are Eastern. There is no published request limit; normal conversational use is expected.",
+  "anything_else": "Biznia for Business is for owners of businesses listed on Biznia, a booking platform in Sarnia, Ontario, in a free pilot. Customers use a separate connector named Biznia.\n\nMoney: no tool moves money by itself. refund_payment and approve_refund return a single-use Biznia page, and a refund is sent only when the owner presses Refund there. start_monthly_plan returns a Stripe checkout page; it is switched off today and nothing can be charged before April 10, 2027.\n\nCharge-free testing: the test business has Stripe switched off, so nothing can be charged or paid out. The reviewer guide covers every tool: https://github.com/rahul961004/biznia-claude-plugin/blob/main/muse/business/REVIEWER-GUIDE.md\n\nThe server is hosted at biznia-mcp.vercel.app, which BizNia AI Inc. runs on Vercel. That is why the endpoint is not on biznia.ca.\n\nverify_business_claim cannot be completed by an outside tester by design: it needs a code that is sent to a business's own inbox."
+}
