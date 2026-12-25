@@ -14,7 +14,7 @@ Some results below are refusals. They are the correct answer for a test account 
 | Show Biznia Review Test Shop | `search_businesses`, `get_business_details`, `business_overview` | Profile, services, reviews |
 | Who can I book a haircut with? | `list_business_staff` | Sam |
 | What times are open for the cleaning next Monday? | `check_availability` | Open times and one question: how many bedrooms |
-| Find candles | `search_products` | Test candle, $12 |
+| Find a test candle | `search_products` | Test candle, $12 |
 | What's happening in Sarnia this week? | `whats_happening` | Current local updates, or a clear "nothing listed" |
 | Does TEST10 work on the cleaning? | `check_coupon` | 10% off, $72 |
 
@@ -40,7 +40,7 @@ Some results below are refusals. They are the correct answer for a test account 
 | Order two test candles for pickup | `place_order` | An order number, total $24 |
 | Show my orders | `my_orders` | The order and its status |
 | Cancel that order | `cancel_order` | Cancelled |
-| Is the test guest suite free for two nights next month? | `check_date_availability` | Yes, $200 in total |
+| Is the test guest suite at Biznia Review Test Shop free for two nights next month? | `check_date_availability` | Yes, $200 in total |
 | Book it | `book_stay` | A stay number |
 | Show my stays, then cancel it | `my_stays`, `cancel_stay` | Cancelled, dates free again |
 
@@ -60,7 +60,7 @@ Some results below are refusals. They are the correct answer for a test account 
 |---|---|---|
 | Show my payments | `my_payments` | Visits marked paid. They are test records with no real payment, so there is no receipt |
 | Send the payment link for my unpaid booking | `get_payment_link` | Expected refusal or a note that the shop arranges payment, because Stripe is off |
-| Pay the balance on my booking | `pay_balance` | Expected refusal: nothing is due |
+| Pay the balance on my booking | `pay_balance` | Expected refusal: the first payment is not made yet, because the shop arranges payment itself |
 | Ask for a refund on a paid visit | `request_refund` | Request opened. No money moves |
 | Show my refund requests | `my_refund_requests` | The request and its status |
 

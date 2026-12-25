@@ -35,7 +35,7 @@
       ]
     },
     {
-      "text": "Order two candles from a local shop in Sarnia.",
+      "text": "Order a candle from a local shop in Sarnia.",
       "tools": [
         "search_products",
         "place_order"
