@@ -2,7 +2,7 @@
 
 The sign-in details are given privately in the submission, never in this file. Sign in with the email and password; no code is sent. The account owns one business, "Biznia Review Test Shop".
 
-Only the reviewer sign-ins can see this shop in search. Stripe is switched off for it, so **nothing can be charged, refunded or paid out**. Emails go to addresses run by Biznia. Please change only this shop.
+Only the reviewer sign-ins can see this shop in search. During the review Biznia runs on Stripe's test mode and the shop has a Stripe test account, so **no real money can be charged, refunded or paid out**. Emails go to addresses run by Biznia. Please change only this shop.
 
 Some results below are refusals. They are the correct answer for a test account and are marked "expected refusal".
 
@@ -70,14 +70,16 @@ Use the customer connector's test account to make a booking, order and stay firs
 
 ## 5. Refunds and Stripe
 
+First make a paid booking: in the customer connector, book a haircut ($35), pay on the Stripe test page with card 4242 4242 4242 4242, any future expiry date and any three-digit security code, then ask for a refund. The $80 visits are sample records with no payment behind them, so pressing Refund for one of those fails.
+
 | Ask | Tools | Expect |
 |---|---|---|
-| Any refund requests? | `list_refund_requests` | Open test requests for $80 |
-| Approve one | `approve_refund` | A single-use Biznia page. **No money has moved.** Pressing Refund there fails, because the test visit has no real payment |
-| Decline another | `decline_refund` | Declined |
-| Refund a paid test visit; reason "test" | `refund_payment` | The same kind of page |
-| Is Stripe connected? | `get_stripe_status`, `get_stripe_balance`, `get_stripe_payouts` | Not connected |
-| Connect Stripe; open my payouts page | `connect_stripe`, `get_stripe_payout_link` | A note that Stripe stays off for the test shop |
+| Any refund requests? | `list_refund_requests` | Open test requests |
+| Approve the $35 one | `approve_refund` | A single-use Biznia page. **No money has moved.** Pressing Refund there sends the test refund, and the booking then shows as refunded |
+| Decline an $80 one | `decline_refund` | Declined |
+| Refund a booking paid with the test card; reason "test" | `refund_payment` | The same kind of page |
+| Is Stripe connected? | `get_stripe_status`, `get_stripe_balance`, `get_stripe_payouts` | Connected, with test balances and transactions |
+| Connect Stripe; open my payouts page | `connect_stripe`, `get_stripe_payout_link` | Links to Stripe's test pages for this shop |
 
 ## 6. Coupons, updates and booking link
 

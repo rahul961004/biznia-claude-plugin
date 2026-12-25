@@ -2,7 +2,7 @@
 
 The sign-in details are given privately in the submission, never in this file. Sign in with the email and password; no code is sent.
 
-**Test business:** "Biznia Review Test Shop". Only the reviewer sign-ins can see it in search. Stripe is switched off for it, so **nothing can be charged**: every booking, order and stay completes, and the result says payment is arranged with the business. It has bookable times every day until the end of 2027. Emails go to addresses run by Biznia.
+**Test business:** "Biznia Review Test Shop". Only the reviewer sign-ins can see it in search. During the review Biznia runs on Stripe's test mode, so **no real money can move**. Every booking, order and stay comes with a Stripe test payment page. Pay there with Stripe's test card 4242 4242 4242 4242, any future expiry date and any three-digit security code. Stripe's test page refuses real cards, so a real Link wallet may not finish there. It has bookable times every day until the end of 2027. Emails go to addresses run by Biznia.
 
 Some results below are refusals. They are the correct answer for a test account and are marked "expected refusal".
 
@@ -22,7 +22,7 @@ Some results below are refusals. They are the correct answer for a test account 
 
 | Ask | Tools | Expect |
 |---|---|---|
-| Book the cleaning next Monday at 9, three bedrooms, with TEST10 | `book_service` | A booking number, the price and the payment note |
+| Book the cleaning next Monday at 9, three bedrooms, with TEST10 | `book_service` | A booking number, the price and a Stripe test payment link |
 | Book the cleaning every week for four weeks | `book_recurring_service` | Four bookings; any skipped date is listed |
 | Skip the second week | `skip_series_dates` | That booking is cancelled, the rest stay |
 | Cancel the series | `cancel_recurring_series` | Future bookings cancelled |
@@ -37,11 +37,11 @@ Some results below are refusals. They are the correct answer for a test account 
 
 | Ask | Tools | Expect |
 |---|---|---|
-| Order two test candles for pickup | `place_order` | An order number, total $24 |
+| Order two test candles for pickup | `place_order` | An order number, total $24, and a payment link |
 | Show my orders | `my_orders` | The order and its status |
 | Cancel that order | `cancel_order` | Cancelled |
 | Is the test guest suite at Biznia Review Test Shop free for two nights next month? | `check_date_availability` | Yes, $200 in total |
-| Book it | `book_stay` | A stay number |
+| Book it | `book_stay` | A stay number and a payment link |
 | Show my stays, then cancel it | `my_stays`, `cancel_stay` | Cancelled, dates free again |
 
 ## 4. Quotes and callbacks
@@ -58,10 +58,12 @@ Some results below are refusals. They are the correct answer for a test account 
 
 | Ask | Tools | Expect |
 |---|---|---|
-| Show my payments | `my_payments` | Visits marked paid. They are test records with no real payment, so there is no receipt |
-| Send the payment link for my unpaid booking | `get_payment_link` | Expected refusal or a note that the shop arranges payment, because Stripe is off |
-| Pay the balance on my booking | `pay_balance` | Expected refusal: the first payment is not made yet, because the shop arranges payment itself |
-| Ask for a refund on a paid visit | `request_refund` | Request opened. No money moves |
+| Book a haircut with Sam on Tuesday | `book_service` | A booking number and a Stripe test payment link for $35. Pay it with the test card |
+| Did my payment go through? | `my_bookings` | Paid |
+| Show my payments | `my_payments` | The $35 payment with a Stripe receipt link. Older $80 visits are sample records, so they have no receipt |
+| Send the payment link for my unpaid booking | `get_payment_link` | The payment link for a booking that is not paid yet |
+| Pay the balance on my booking | `pay_balance` | Expected refusal: no balance is due. A balance exists only after a deposit is paid |
+| Ask for a refund on the haircut | `request_refund` | Request opened for $35. No money moves until the shop approves it in the business connector |
 | Show my refund requests | `my_refund_requests` | The request and its status |
 
 ## 6. Reviews
