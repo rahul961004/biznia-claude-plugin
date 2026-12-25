@@ -48,7 +48,7 @@ Payments are taken by Stripe on Stripe's own page. The local business is the sel
 
 1. The tool result states the item, the seller, the total in Canadian dollars, and any deposit and balance.
 2. The booking or order is made in the conversation and gets its own number straight away.
-3. The result carries a Stripe link for that exact amount. The person enters their card there.
+3. The result carries a Stripe link for that exact amount. In Muse, the result also says that Muse can pay that page with the person's Stripe Link wallet once they approve the total. The person can also open the link and enter their card.
 4. The payment status is then shown by `my_bookings`, `my_orders` or `my_stays`.
 
 Biznia adds no customer fee. Refunds are decided by the business. See [terms](https://biznia.ca/terms/) and [refunds](https://biznia.ca/refunds/).

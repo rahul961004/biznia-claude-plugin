@@ -29,6 +29,7 @@ TOOLS.md is generated. Edit `intro.md`, `common.md` or `effects.json` instead.
 - [ ] The two reviewer sign-ins exist and the test business is switched on for them
 - [ ] Every step of both reviewer guides has been run on those sign-ins
 - [ ] `node muse/build.mjs --check` passes
+- [ ] A payment has been tried from a real Muse account, up to Muse asking for approval
 - [ ] Name (as on government ID) and company email are filled in on the form by the person submitting
 - [ ] Ownership-check codes from Muse are added to the server within 7 days of being issued
 
