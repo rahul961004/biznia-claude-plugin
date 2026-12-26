@@ -5,7 +5,7 @@
 | Customer: `Biznia` | [biznia](biznia) | [biznia.zip](biznia.zip) | `https://book.biznia.ca/api/mcp` |
 | Owner: `Biznia Business` | [biznia-business](biznia-business) | [biznia-business.zip](biznia-business.zip) | `https://biznia-mcp.vercel.app/api/mcp/business` |
 
-The customer plugin has its own address because OpenAI checks ownership with one token per address, and the other address holds the owner plugin's token. On `book.biznia.ca` the server also leaves out what OpenAI's guidelines do not allow: card links for services and stays, and one-time codes.
+The customer plugin has its own address because OpenAI checks ownership with one token per address, and the other address holds the owner plugin's token. On `book.biznia.ca` the server also leaves out the tools for joining Biznia, claiming a business (it takes a one-time code, which OpenAI does not allow) and approving review photos.
 
 The owner plugin in review at OpenAI is version 1.0.2, with a shorter listing and no skill. The `biznia-business` folder here is an older copy.
 

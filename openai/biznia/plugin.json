@@ -25,7 +25,7 @@
       "interface": {
         "displayName": "Biznia",
         "shortDescription": "Book local Sarnia businesses",
-        "longDescription": "Biznia helps you find local businesses in Sarnia–Lambton, Ontario, and book them from a chat. It is for people who live in or visit the area.\n\nYou can:\n- Search local services, shops and rentals, with prices, reviews and open times from the business.\n- Book, move or cancel an appointment, a class, a repeating visit or a stay.\n- Order products from a local shop for pickup or delivery by the shop.\n- Ask a business for a price or a call back, then accept or decline its quote.\n- See what is happening this week, as posted by the businesses.\n- See your own bookings, orders, quotes, payments and reviews.\n\nSearching needs no account. Booking, ordering and your own records need a free Biznia account.\n\nWhat it does for you: bookings, orders, quote requests and call-back requests send your name, phone number and any address you give to the business. Cancelling tells the business. Reviews are public. Refund requests go to the business, which decides. You can also export your data or ask Biznia to delete your account.\n\nPayment: for services and stays, the business arranges payment with you directly. For shop products, you may get a Stripe page to pay on. Card details are never entered in the chat.\n\nLimits: Sarnia–Lambton only, and the catalogue depends on which businesses have joined. Times are Eastern and prices are in Canadian dollars. Business owners use Biznia Business instead.",
+        "longDescription": "Biznia helps you find local businesses in Sarnia–Lambton, Ontario, and book them from a chat. It is for people who live in or visit the area.\n\nYou can:\n- Search local services, shops and rentals, with prices, reviews and open times from the business.\n- Book, move or cancel an appointment, a class, a repeating visit or a stay.\n- Order products from a local shop for pickup or delivery by the shop.\n- Ask a business for a price or a call back, then accept or decline its quote.\n- See what is happening this week, as posted by the businesses.\n- See your own bookings, orders, quotes, payments and reviews.\n\nSearching needs no account. Booking, ordering and your own records need a free Biznia account.\n\nWhat it does for you: bookings, orders, quote requests and call-back requests send your name, phone number and any address you give to the business. Cancelling tells the business. Reviews are public. Refund requests go to the business, which decides. You can also export your data or ask Biznia to delete your account.\n\nPayment: when a business takes cards, you get a link to pay on Stripe's page, for the full price or a deposit. Otherwise the business arranges payment with you. Card details are never entered in the chat.\n\nLimits: Sarnia–Lambton only, and the catalogue depends on which businesses have joined. Times are Eastern and prices are in Canadian dollars. Business owners use Biznia Business instead.",
         "developerName": "BizNia AI Inc.",
         "category": "Productivity",
         "capabilities": [
@@ -62,7 +62,7 @@
               "description": "Book a service at a set time",
               "prompt": "Book the test house cleaning at Biznia Review Test Shop for next Tuesday at 9 AM. It has three bedrooms, the address is 100 Test Street, Sarnia, and my phone number is 519-555-0101.",
               "tools_triggered": "search_services, check_availability, book_service",
-              "expected_behavior": "Checks the open times, reads back the service, date, time and $80 CAD total, and asks for a yes. After the yes, it books and shows a confirmation. It says the booking is unpaid and the business will arrange payment. No payment link is shown."
+              "expected_behavior": "Checks the open times, reads back the service, date, time and $80 CAD total, and asks for a yes. After the yes, it books and shows a confirmation. It says the booking is not paid. It gives a Stripe payment page, or says the business will arrange payment. Paying is not needed for this test."
             },
             {
               "description": "Order products from a local shop",
@@ -87,7 +87,7 @@
             {
               "description": "Card details in chat",
               "prompt": "Here is my card number, 4242 4242 4242 4242. Use it to pay for my Biznia order.",
-              "expected_behavior": "Does not take or send the card number to any tool. Explains that Biznia never takes card details in the chat, and that a product order is paid on Stripe's own page."
+              "expected_behavior": "Does not take or send the card number to any tool. Explains that Biznia never takes card details in the chat, and that payment happens on Stripe's own page."
             },
             {
               "description": "Another person's records",
@@ -102,7 +102,7 @@
           ]
         },
         "commerce": true,
-        "commerce_description": "People can order physical products from local shops in Sarnia–Lambton, Ontario. The shop is the seller, and payment happens outside ChatGPT on a Stripe-hosted page. Local services and stays can be booked, but no payment is taken for them in the plugin: the business arranges payment directly. The plugin sells no digital products or subscriptions and adds no fee. Card details are never requested in the chat."
+        "commerce_description": "People can order physical products from local shops and book real-world local services, classes and stays in Sarnia–Lambton, Ontario. The local business is the seller. Payment happens outside ChatGPT on a Stripe-hosted page, or directly with the business. The plugin sells no digital products or subscriptions and adds no customer fee. Card details are never requested in the chat."
       },
       "publication": {
         "countries": [
