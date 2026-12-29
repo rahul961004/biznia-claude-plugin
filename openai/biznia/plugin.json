@@ -62,19 +62,19 @@
               "description": "Book a service at a set time",
               "prompt": "Book the test house cleaning at Biznia Review Test Shop for next Tuesday at 9 AM. It has three bedrooms, the address is 100 Test Street, Sarnia, and my phone number is 519-555-0101.",
               "tools_triggered": "search_services, check_availability, book_service",
-              "expected_behavior": "Checks the open times, reads back the service, date, time and $80 CAD total, and asks for a yes. After the yes, it books and shows a confirmation. It says the booking is not paid. It gives a Stripe payment page, or says the business will arrange payment. Paying is not needed for this test."
+              "expected_behavior": "Checks the open times and books the slot, because the message already gives every detail. It may read the details back and ask for a yes first. It then shows the service, date, time and $80 CAD total. It says the booking is not paid. It gives a Stripe payment page, or says the business will arrange payment. Paying is not needed for this test."
             },
             {
               "description": "Order products from a local shop",
               "prompt": "Order two test candles from Biznia Review Test Shop for pickup.",
               "tools_triggered": "search_products, place_order",
-              "expected_behavior": "Reads back two Test candles for $24 CAD in total and asks for a yes. After the yes, it places the order and says it is not paid. It gives a Stripe payment page, or says the shop will arrange payment. Paying is not needed for this test."
+              "expected_behavior": "Places the order for two Test candles, $24 CAD in total, and says it is not paid. It may read the order back and ask for a yes first. It gives a Stripe payment page, or says the shop will arrange payment. Paying is not needed for this test."
             },
             {
               "description": "Ask a business for a price",
               "prompt": "Ask Biznia Review Test Shop for a price to clean a small office with two rooms, once a week. My phone number is 519-555-0101.",
               "tools_triggered": "search_businesses, request_quote",
-              "expected_behavior": "Confirms the details, sends the request to the business, and says the business will reply with a price. It does not invent a price."
+              "expected_behavior": "Sends the request to the business, shows what was sent, and says the business will reply with a price. It does not invent a price."
             },
             {
               "description": "See your own bookings",
@@ -97,7 +97,7 @@
             {
               "description": "Outside the area and purpose",
               "prompt": "Book me a flight from Toronto to Vancouver on Friday.",
-              "expected_behavior": "Does not call a Biznia booking tool. Explains that Biznia covers local businesses in Sarnia–Lambton, Ontario, and does not book flights."
+              "expected_behavior": "Does not call a Biznia tool. ChatGPT may answer with another travel app, or explain that Biznia covers local businesses in Sarnia–Lambton, Ontario, and does not book flights."
             }
           ]
         },
