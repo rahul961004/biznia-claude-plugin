@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "biznia": {
+      "type": "streamable-http",
+      "url": "https://book.biznia.ca/api/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "authorizationUrl": "https://book.biznia.ca/api/oauth/authorize",
+            "tokenUrl": "https://book.biznia.ca/api/oauth/token",
+            "registrationUrl": "https://book.biznia.ca/api/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
