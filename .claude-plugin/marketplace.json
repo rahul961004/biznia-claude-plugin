@@ -21,14 +21,14 @@
     {
       "name": "biznia-business",
       "source": "./plugins/biznia-business",
-      "description": "For Sarnia business owners: join Biznia, then manage your live listing, bookings and orders; its tools can submit a business application, link your account to your business by a one-time code emailed to the business address on file, send quotes, customer emails and Biznia requests, publish listing changes and review replies, delete by deactivating services, products, units and staff, cancel stays and bookings, prepare customer refunds that you confirm on a Biznia page, change staff, upload-link and booking-link access, publish and take down specials and events, create and turn off coupon codes, record acceptance of new terms, and open Stripe pages to start or manage the $19/month Biznia plan (no charge before April 10, 2027).",
+      "description": "For Sarnia business owners: join Biznia, then manage your live listing, bookings and orders; its tools can submit a business application, link your account to your business by a one-time code emailed to the business address on file, send quotes, customer emails and Biznia requests, publish listing changes and review replies, delete by deactivating services, products, units and staff, cancel stays and bookings, prepare customer refunds that you confirm on a Biznia page, change staff, upload-link and booking-link access, publish and take down specials and events, and create and turn off coupon codes.",
       "category": "productivity",
       "tags": [
         "small-business",
         "booking-management",
         "sarnia"
       ],
-      "version": "1.6.0"
+      "version": "1.6.1"
     }
   ]
 }
