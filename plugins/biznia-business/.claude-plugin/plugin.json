@@ -18,9 +18,6 @@
     "ontario",
     "local-services"
   ],
-  "icon": "./icon.png",
-  "documentationUrl": "https://biznia.ca/support",
-  "supportUrl": "https://biznia.ca/support",
-  "privacyPolicyUrl": "https://biznia.ca/privacy",
-  "termsOfServiceUrl": "https://biznia.ca/terms"
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://biznia.ca/privacy"
 }
